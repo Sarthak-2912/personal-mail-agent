@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-mail-agent"
+version = "0.1.0"
+description = "Personal Mail Agent"
+requires-python = ">=3.13"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+    "api*",
+    "auth*",
+    "database*",
+    "gmail*",
+    "models*",
+    "services*",
+    "config*"
+]
